@@ -1,0 +1,42 @@
+{
+  "name": "zk-font",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.4",
+    "@types/js-cookie": "^3.0.6",
+    "axios": "^0.26.1",
+    "echarts": "^5.4.3",
+    "fabric": "^7.2.0",
+    "html5-qrcode": "^2.3.8",
+    "js-cookie": "^3.0.5",
+    "nprogress": "^0.2.0",
+    "phaser": "^3.88.2",
+    "pinia": "^2.1.7",
+    "three": "^0.183.2",
+    "vue": "^3.5.13",
+    "vue-router": "^4.3.0",
+    "vue3-qr-reader": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.1",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^8.7.1",
+    "sass": "^1.71.1",
+    "sass-loader": "^12.6.0",
+    "typescript": "^4.6.2",
+    "vite": "^6.1.0",
+    "vite-plugin-windicss": "^1.9.4",
+    "vue-tsc": "^1.8.27",
+    "windicss": "^3.5.6"
+  }
+}
